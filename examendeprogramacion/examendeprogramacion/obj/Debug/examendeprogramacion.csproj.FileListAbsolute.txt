@@ -1,0 +1,11 @@
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\bin\Debug\examendeprogramacion.exe.config
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\bin\Debug\examendeprogramacion.exe
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\bin\Debug\examendeprogramacion.pdb
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.csproj.AssemblyReference.cache
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.Form1.resources
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.Properties.Resources.resources
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.csproj.GenerateResource.cache
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.csproj.CoreCompileInputs.cache
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.exe
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.pdb
+C:\Users\SALGADO\Desktop\Examen\examendeprogramacion\examendeprogramacion\obj\Debug\examendeprogramacion.exe.config
